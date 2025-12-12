@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop Pro X15",
+      "price": 55000,
+      "category": "Electronics",
+      "description": "High-performance laptop with 16GB RAM and 512GB SSD.",
+      "image": "https://picsum.photos/seed/laptop1/300/200"
+    },
+    {
+      "id": 2,
+      "name": "iPhone 14",
+      "price": 78000,
+      "category": "Mobiles",
+      "description": "Apple iPhone 14 with A15 Bionic processor and 128GB storage.",
+      "image": "https://picsum.photos/seed/iphone/300/200"
+    },
+    {
+      "id": 3,
+      "name": "Noise Cancelling Headphones",
+      "price": 3500,
+      "category": "Audio",
+      "description": "Wireless headphones with active noise cancellation.",
+      "image": "https://picsum.photos/seed/headphones/300/200"
+    },
+    {
+      "id": 4,
+      "name": "Smart Watch ZX",
+      "price": 4200,
+      "category": "Wearables",
+      "description": "Smartwatch with heart-rate monitor and Bluetooth calling.",
+      "image": "https://picsum.photos/seed/smartwatch/300/200"
+    },
+    {
+      "id": 5,
+      "name": "Bluetooth Speaker Mini",
+      "price": 1900,
+      "category": "Audio",
+      "description": "Portable speaker with deep bass and 10-hour battery life.",
+      "image": "https://picsum.photos/seed/speaker/300/200"
+    },
+    {
+      "id": 6,
+      "name": "Gaming Keyboard RGB",
+      "price": 2500,
+      "category": "Accessories",
+      "description": "Mechanical RGB keyboard with custom lighting profiles.",
+      "image": "https://picsum.photos/seed/keyboard/300/200"
+    },
+    {
+      "id": 7,
+      "name": "USB-C Fast Charger 30W",
+      "price": 899,
+      "category": "Accessories",
+      "description": "Fast charger suitable for most smartphones and tablets.",
+      "image": "https://picsum.photos/seed/charger/300/200"
+    },
+    {
+      "id": 8,
+      "name": "Wireless Mouse Pro",
+      "price": 799,
+      "category": "Accessories",
+      "description": "Ergonomic wireless mouse with 1600 DPI sensitivity.",
+      "image": "https://picsum.photos/seed/mouse/300/200"
+    },
+    {
+      "id": 9,
+      "name": "Home Security Camera HD",
+      "price": 2500,
+      "category": "Smart Home",
+      "description": "Wi-Fi enabled indoor camera with night vision.",
+      "image": "https://picsum.photos/seed/camera/300/200"
+    },
+    {
+      "id": 10,
+      "name": "Portable Hard Drive 1TB",
+      "price": 4100,
+      "category": "Storage",
+      "description": "1TB USB 3.0 portable hard drive for backup and storage.",
+      "image": "https://picsum.photos/seed/hdd/300/200"
+    }
+  ]
+}
