@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { useCart } from "../context/CartContext";
 
 type Product = {
   id: number;
@@ -12,6 +13,8 @@ type Product = {
 const Products = () => {
   const [products, setProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
+
+  const { dispatch } = useCart();
 
   const fetchProducts = async () => {
     try {
@@ -51,6 +54,16 @@ const Products = () => {
                 <strong>{name}</strong> — ₹{price}
               </p>
               <p>{product.description}</p>
+              <button
+                onClick={() =>
+                  dispatch({
+                    type: "ADD_TO_CART",
+                    payload: { id, name, price, quantity: 1 },
+                  })
+                }
+              >
+                Add to Cart
+              </button>
             </div>
           );
         })}
